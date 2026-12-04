@@ -1,0 +1,31 @@
+Pedro Valencia - CASA 18, Sud América de Miramar
+
+LO QUE LE PEDI A LA IA
+Resumen de mis pedidos, escrito más informal (no es una transcripción literal):
+
+Hazme la pagina con el nombre de pedro valencia. Busca datos reales del
+instagram del voley sudamerica de miramar y fijate las veces que jugo
+CASA18 masculina. Usa tambien https://amv.ar/teams/9121 y pone las fuentes,
+la tabla y el grafico. Hace el programa de python para el video y al final
+explicame como subir todo al repo que quiera.
+
+3 DATOS REVISADOS CON AYUDA DE IA - 03/12/2026
+1. En la fase regular aparecen 12 registros. Los 2 de bronce van aparte,
+   por eso en el historial hay 14 en total.
+2. Las victorias fueron 3-2 contra CAQ A el 11/10 y 3-1 contra CAQ B el
+   18/10. Son 2 ganados, como dice la tabla.
+3. En la tabla figuran 5 puntos y puesto 11. Las dos victorias dan 2 y 3
+   puntos. En fase regular hay 10 derrotas, todas por 0-3 o 1-3.
+Fuentes: https://amv.ar/teams/9121
+https://amv.ar/teams/9121/matches
+
+Ojo: CASA 18 figura en Primera Ascenso masculina en este torneo.
+El partido del 24/10 tiene tres sets 0-25 y no se confirmo la causa.
+Instagram se uso para confirmar el club de Miramar y los colores.
+
+CAMBIOS REALIZADOS
+1. En index.html cambio el titulo: antes decia "Un equipo. Mucho por
+   seguir jugando." y ahora "Somos el Suda. Seguimos jugando juntos."
+2. En estilos.css cambio, un verde diferente.
+3. En index.html cambio el pie a "Pedro Valencia · CASA 18 · Miramar · 2026".
+
