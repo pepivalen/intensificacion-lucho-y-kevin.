@@ -41,14 +41,4 @@ Por eso se habla de registros oficiales, no de 14 encuentros efectivamente
 disputados en cancha. Instagram se revisó para la identidad y colores;
 no se confundieron posteos de otras categorías con resultados de CASA 18.
 
-## Antes de entregar
 
-- Hacer personalmente los tres cambios manuales y registrarlos en `prompts.txt`.
-- Revisar personalmente tres datos con los enlaces y entender el cálculo.
-- Comparar el programa con el usado en clase y realizar sus tres cambios.
-- Publicar el repositorio y probar el enlace desde un celular real.
-- Grabar una explicación con palabras propias y practicar cambios en vivo.
-
-El proyecto se preparó con asistencia de IA. El historial local refleja
-cinco incorporaciones reales de archivos, sin atribuir cambios manuales
-al alumno. Ver `SUBIR_A_GITHUB.md` y `GUIA_EXPLICACION.md`.
